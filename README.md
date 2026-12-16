@@ -1,1 +1,2 @@
-## Mwnthai Narzary — Academic portfolio
+# Mwnthai Narzary — Academic website
+Upload all files in this directory to the root of mwnthainarzary.github.io. Enable GitHub Pages from main / root. Edit publication records in main.js. The list is selected, not exhaustive; the ICMLDE paper is marked accepted pending confirmation of publication. Two records lack verified author lists and use profile links. Replace the initials panel with your photo and add a CV when available. No build step required.
